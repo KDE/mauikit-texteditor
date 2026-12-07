@@ -1,0 +1,223 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mauikittexteditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/code/documenthandler.cpp:166
+#, kde-format
+msgid "File changed externally"
+msgstr "Fayl taşqaridan özgartirildi"
+
+#: src/code/documenthandler.cpp:166
+#, kde-format
+msgid "You can reload the file or save your changes now"
+msgstr ""
+"Faylni qayta yuklaşingiz yoki özgarişlaringizni hozir saqlaşingiz mumkin"
+
+#: src/code/documenthandler.cpp:177
+#, kde-format
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: src/code/documenthandler.cpp:177
+#, kde-format
+msgid "Auto Reload"
+msgstr "Avtomatik qayta yuklaş"
+
+#: src/code/documenthandler.cpp:177 src/code/documenthandler.cpp:185
+#: src/controls.6/TextEditor.qml:496
+#, kde-format
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: src/code/documenthandler.cpp:183
+#, kde-format
+msgid "File can not be saved"
+msgstr "Faylni saqlab bölmaydi"
+
+#: src/code/documenthandler.cpp:191
+#, kde-format
+msgid "Your file was removed"
+msgstr "Faylingiz öçirilgan"
+
+#: src/code/documenthandler.cpp:191
+#, kde-format
+msgid ""
+"This file does not longer exist in your local storage, however you can save "
+"it again"
+msgstr ""
+"Bu fayl endi mahalliy xotirangizda mavjud emas, biroq uni qayta saqlaşingiz "
+"mumkin"
+
+#: src/code/documenthandler.cpp:197
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/code/documenthandler.cpp:791
+#, kde-format
+msgid "Cannot save: "
+msgstr "Saqlab bölmadi: "
+
+#: src/code/documenthandler.cpp:792
+#, kde-format
+msgid "Cannot save file "
+msgstr "Faylni saqlab bölmadi "
+
+#: src/code/moduleinfo.cpp:18
+#, kde-format
+msgid "Text editor controls."
+msgstr "Matn muharriri boşqaruv elementlari."
+
+#: src/controls.6/ColorSchemesPage.qml:53
+#: src/controls.6/ColorSchemesPage.qml:74
+#, kde-format
+msgid "Colors"
+msgstr "Ranglar"
+
+#: src/controls.6/ColorSchemesPage.qml:75
+#, kde-format
+msgid ""
+"Configure the style of the syntax highlighting. This configuration in not "
+"applied for rich text formats."
+msgstr ""
+"Sintaksisni ajratib körsatiş uslubini sozlang. Bu sozlama boyitilgan matn "
+"formatlariga qöllanilmaydi."
+
+#: src/controls.6/ColorSchemesPage.qml:79
+#, kde-format
+msgid "Color"
+msgstr "Rang"
+
+#: src/controls.6/ColorSchemesPage.qml:80
+#, kde-format
+msgid "Editor background color."
+msgstr "Muharrir fon rangi."
+
+#: src/controls.6/ColorSchemesPage.qml:110
+#, kde-format
+msgid "Theme"
+msgstr "Mavzu"
+
+#: src/controls.6/ColorSchemesPage.qml:111
+#, kde-format
+msgid "Editor color scheme style."
+msgstr "Muharrir rang sxemasi uslubi."
+
+#: src/controls.6/TextEditor.qml:271
+#, kde-format
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: src/controls.6/TextEditor.qml:284
+#, kde-format
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: src/controls.6/TextEditor.qml:300
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/controls.6/TextEditor.qml:319
+#, kde-format
+msgid "Cut"
+msgstr "Kesiş"
+
+#: src/controls.6/TextEditor.qml:337
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: src/controls.6/TextEditor.qml:355
+#, kde-format
+msgid "Select All"
+msgstr "Hammasini tanlaş"
+
+#: src/controls.6/TextEditor.qml:370
+#, kde-format
+msgid "Search Selected Text on Google..."
+msgstr "Tanlangan matnni Googleʼda qidiriş..."
+
+#: src/controls.6/TextEditor.qml:382
+#, kde-format
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: src/controls.6/TextEditor.qml:392
+#, kde-format
+msgid "Save as Contact"
+msgstr "Kontakt sifatida saqlaş"
+
+#: src/controls.6/TextEditor.qml:402
+#, kde-format
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: src/controls.6/TextEditor.qml:417
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: src/controls.6/TextEditor.qml:431
+#, kde-format
+msgid "Spelling"
+msgstr "Imlo"
+
+#: src/controls.6/TextEditor.qml:472
+#, kde-format
+msgid "No suggestions for \"%1\""
+msgstr "\"%1\" uçun takliflar yöq"
+
+#: src/controls.6/TextEditor.qml:482
+#, kde-format
+msgid "Add \"%1\" to dictionary"
+msgstr "\"%1\" ni luğatga qöşiş"
+
+#: src/controls.6/TextEditor.qml:510
+#, kde-format
+msgid "Enable Spellchecker"
+msgstr "Imlo tekşiruvini yoqiş"
+
+#: src/controls.6/TextEditor.qml:597
+#, kde-format
+msgid "Case Sensitive"
+msgstr "Katta-kiçik harflarni farqlaş"
+
+#: src/controls.6/TextEditor.qml:604
+#, kde-format
+msgid "Whole Words Only"
+msgstr "Faqat butun sözlar"
+
+#: src/controls.6/TextEditor.qml:614
+#, kde-format
+msgid "Find"
+msgstr "Qidiriş"
+
+#: src/controls.6/TextEditor.qml:645 src/controls.6/TextEditor.qml:652
+#, kde-format
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#: src/controls.6/TextEditor.qml:662
+#, kde-format
+msgid "Replace All"
+msgstr "Barçasini almaştiriş"
+
+#: src/controls.6/TextEditor.qml:923
+#, kde-format
+msgid "Body"
+msgstr "Asosiy qism"
