@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the mauikit-texteditor package.
 #
 # SPDX-FileCopyrightText: 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: mauikit-texteditor\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2025-06-07 16:57+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -47,7 +48,7 @@ msgstr "Ignorēt"
 #: src/code/documenthandler.cpp:183
 #, kde-format
 msgid "File can not be saved"
-msgstr "Datni nevar saglabāt."
+msgstr "Datni nevar saglabāt"
 
 #: src/code/documenthandler.cpp:191
 #, kde-format
@@ -125,7 +126,7 @@ msgstr "Atsaukt"
 #: src/controls.6/TextEditor.qml:284
 #, kde-format
 msgid "Redo"
-msgstr "Atatsaukt"
+msgstr "Atkārtot"
 
 #: src/controls.6/TextEditor.qml:300
 #, kde-format
@@ -150,7 +151,7 @@ msgstr "Atlasīt visu"
 #: src/controls.6/TextEditor.qml:370
 #, kde-format
 msgid "Search Selected Text on Google..."
-msgstr "Meklēt atlasīto tekstu ar „Google“..."
+msgstr "Meklēt atlasīto tekstu ar „Google“…"
 
 #: src/controls.6/TextEditor.qml:382
 #, kde-format
@@ -210,12 +211,12 @@ msgstr "Meklēt"
 #: src/controls.6/TextEditor.qml:645 src/controls.6/TextEditor.qml:652
 #, kde-format
 msgid "Replace"
-msgstr "Aizvietot"
+msgstr "Aizstāt"
 
 #: src/controls.6/TextEditor.qml:662
 #, kde-format
 msgid "Replace All"
-msgstr "Aizvietot visus"
+msgstr "Aizstāt visus"
 
 #: src/controls.6/TextEditor.qml:923
 #, kde-format
