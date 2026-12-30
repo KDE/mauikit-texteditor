@@ -150,7 +150,7 @@ msgstr "Hammasini tanlaş"
 #: src/controls.6/TextEditor.qml:370
 #, kde-format
 msgid "Search Selected Text on Google..."
-msgstr "Tanlangan matnni Googleʼda qidiriş..."
+msgstr "Tanlangan matnni Googleda qidiriş..."
 
 #: src/controls.6/TextEditor.qml:382
 #, kde-format
